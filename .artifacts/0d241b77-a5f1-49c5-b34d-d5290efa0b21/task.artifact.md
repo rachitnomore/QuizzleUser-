@@ -1,0 +1,5 @@
+- [x] Update `RegisterActivity.java` in `QuizzleUser`
+    - [x] Add `createdAt` and `lastLogin` fields using `FieldValue.serverTimestamp()`
+- [x] Update `LoginActivity.java` in `QuizzleUser`
+    - [x] Update `lastLogin` and `email` fields using `FieldValue.serverTimestamp()` and `SetOptions.merge()`
+- [ ] Verify build of `QuizzleUser`

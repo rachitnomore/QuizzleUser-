@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "609882922965",
+    "project_id": "quizzle-93784",
+    "storage_bucket": "quizzle-93784.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609882922965:android:c8c7708750385a19c8e75c",
+        "android_client_info": {
+          "package_name": "com.example.quizzleuser"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXUZI6B3IdRqY7rQ5HfjiTJbsRzNhJ4Yg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

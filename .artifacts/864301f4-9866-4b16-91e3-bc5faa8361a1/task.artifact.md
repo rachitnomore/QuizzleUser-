@@ -1,0 +1,4 @@
+- [x] Add performance message strings to `strings.xml`
+- [x] Redesign `activity_result.xml` for modern look
+- [x] Update `ResultActivity.java` with performance logic and new view bindings
+- [x] Build and verify functionality
